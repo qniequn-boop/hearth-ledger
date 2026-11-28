@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HearthLedger — Calm Household Budget &amp; Cashflow Desk</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#/">
+        <span class="brand-mark" aria-hidden="true">HL</span>
+        <div>
+          <span class="brand-name">HearthLedger</span>
+          <span class="brand-sub">Rivera Household · Offline Money Desk</span>
+        </div>
+      </a>
+
+      <nav class="nav-desktop" id="nav-desktop" aria-label="Primary">
+        <a href="#/" data-route="overview" class="nav-link active">Overview</a>
+        <a href="#/ledger" data-route="ledger" class="nav-link">Ledger</a>
+        <a href="#/goals" data-route="goals" class="nav-link">Goals &amp; Funds</a>
+        <a href="#/calculators" data-route="calculators" class="nav-link">Calculators</a>
+      </nav>
+
+      <div class="topbar-controls">
+        <label class="sr-only" for="month-select">Active Month</label>
+        <select id="month-select" class="month-select">
+          <option value="2026-10">October 2026</option>
+          <option value="2026-11" selected>November 2026</option>
+          <option value="2026-12">December 2026 (Plan)</option>
+        </select>
+        <button id="btn-reset-demo" class="btn-ghost" title="Restore sample figures">Reset</button>
+      </div>
+    </header>
+
+    <main id="app-root" class="main" aria-live="polite"></main>
+
+    <nav class="nav-mobile" id="nav-mobile" aria-label="Mobile Navigation">
+      <a href="#/" data-route="overview" class="mob-link active">Overview</a>
+      <a href="#/ledger" data-route="ledger" class="mob-link">Ledger</a>
+      <a href="#/goals" data-route="goals" class="mob-link">Goals</a>
+      <a href="#/calculators" data-route="calculators" class="mob-link">Tools</a>
+    </nav>
+  </div>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
